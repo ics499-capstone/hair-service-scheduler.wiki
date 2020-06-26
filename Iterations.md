@@ -1,1 +1,0 @@
-- [Iteration 1](https://github.com/ics499-capstone/hair-service-scheduler/wiki/Iteration-1)
