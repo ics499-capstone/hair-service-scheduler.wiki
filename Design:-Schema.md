@@ -1,9 +1,9 @@
-table `useraccount`
+## table `useraccount`
 
 ![](https://github.com/ics499-capstone/hair-service-scheduler/blob/master/documentations/relations/1_useraccount.PNG?raw=true)
 | | Attribute | Type | Description |
 |---|---|---|---|
-| PK | id | INT | The Primary Key |
+| **PK** | id | INT | The Primary Key |
 | | username | VARCHAR(64) | The User'susername |
 | | email | VARCHAR(120) | The User's email address |
 | | password_hash | VARCHAR(128) | The User's password in SHA256 |
